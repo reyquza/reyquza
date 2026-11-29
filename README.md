@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Ray
+# Zimu Li(Ray)
 
 B.Eng. student in Information and Communication Engineering at  
 **The University of Tokyo**.
