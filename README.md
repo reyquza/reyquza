@@ -47,7 +47,7 @@ summaries are available in my portfolio.
 
 ## Selected Public Projects
 
-- [**Real-time Chat App**](https://github.com/reyquza/2WIS_skill_test)  
+- [**Real-time Chat App**](https://github.com/reyquza/2WINS_skill_test)  
   One-to-one real-time chat with access control, duplicate-DM prevention,
   REST APIs, and WebSocket communication.  
   `Next.js` `TypeScript` `FastAPI` `SQLAlchemy` `WebSocket`
